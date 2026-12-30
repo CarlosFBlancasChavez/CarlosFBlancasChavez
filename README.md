@@ -33,7 +33,7 @@
 
 ```yaml
 nombre: "Carlos"
-rol: "Estudiante de Ingeniería de Software & Backend-Focused Full Stack Developer"
+rol: "Software Developer & Backend-Focused Full Stack Developer"
 ubicacion: "Lima, Perú"
 enfoque: ["Arquitectura Backend", "Desarrollo Full Stack", "Diseño de APIs"]
 actualmente: "Backend Developer en ELOMUX, construyendo una plataforma ERP interna"
